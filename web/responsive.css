@@ -1,0 +1,629 @@
+@media (min-width: 1560px) {
+  :root {
+    --nav: 250px;
+  }
+  .frame {
+    width: 90%;
+  }
+  .topbar {
+    padding: 44px 0 33px;
+  }
+  .sidebar {
+    padding: 40px 23px 30px;
+  }
+  .launch-tile {
+    padding: 26px 28px;
+  }
+}
+@media (max-width: 1210px) {
+  :root {
+    --nav: 211px;
+  }
+  .frame {
+    width: 92%;
+  }
+  .sidebar {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+  .welcome {
+    min-height: 277px;
+    padding: 34px 4%;
+  }
+  .intro p {
+    max-width: 310px;
+    font-size: 14px;
+  }
+  .desktop-break {
+    display: none;
+  }
+  .welcome:after {
+    background: linear-gradient(90deg, #e9f6f0 32%, transparent 60%);
+  }
+  .account-row {
+    gap: 10px;
+    grid-template-columns: 28px minmax(160px, 2fr) minmax(80px, 0.65fr) minmax(110px, 0.9fr) 104px;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .batch {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .mailbox-name {
+    gap: 8px;
+  }
+  .starters {
+    gap: 12px;
+  }
+  .launch-tile {
+    padding: 19px;
+  }
+  .mail-row {
+    padding: 14px;
+    gap: 10px;
+  }
+}
+@media (max-width: 1040px) {
+  .account-filters {
+    grid-template-columns: minmax(110px, 1fr) 106px 106px;
+    gap: 7px;
+  }
+  .account-filters .dropdown select {
+    padding-inline: 10px 24px;
+    font-size: 13px;
+  }
+  .account-filters .dropdown svg {
+    right: 7px;
+  }
+  :root {
+    --nav: 190px;
+  }
+  .sidebar {
+    padding-top: 24px;
+  }
+  .brand {
+    font-size: 22px;
+  }
+  .brand img {
+    width: 34px;
+    height: 34px;
+  }
+  .btn.compose-btn {
+    margin: 27px 2px 32px;
+  }
+  .topbar {
+    padding-top: 23px;
+    padding-bottom: 24px;
+  }
+  .welcome {
+    min-height: 254px;
+  }
+  .intro p {
+    max-width: 268px;
+  }
+  .intro .btn {
+    padding: 0 13px;
+  }
+  .welcome .postcard {
+    max-width: 59%;
+  }
+  .starters {
+    gap: 10px;
+  }
+  .launch-tile {
+    padding: 16px;
+    gap: 13px;
+  }
+  .launch-tile strong {
+    font-size: 15px;
+  }
+  .launch-tile small {
+    font-size: 12px;
+  }
+  .check-date {
+    font-size: 12px;
+  }
+  .avatar {
+    display: none;
+  }
+  .actions .link span {
+    display: none;
+  }
+  .account-row {
+    grid-template-columns: 28px minmax(185px, 2fr) minmax(80px, 0.7fr) minmax(100px, 0.9fr) 78px;
+  }
+  .mail-row > .hide-narrow {
+    display: none;
+  }
+  .mail-row .only-narrow {
+    display: block;
+  }
+}
+@media (max-width: 870px) {
+  :root {
+    --nav: 0px;
+  }
+  .sidebar {
+    display: none;
+  }
+  .frame {
+    width: 92%;
+    padding-bottom: 32px;
+  }
+  .hamburger,
+  .mobile-pen {
+    display: inline-flex;
+  }
+  .mobile-pen {
+    color: var(--on-btn);
+    background: var(--accent-btn);
+  }
+  .top-tools {
+    margin-left: auto;
+    gap: 11px;
+  }
+  .topbar {
+    padding: 18px 0 20px;
+    gap: 9px;
+  }
+  .topbar h1 {
+    font-size: 23px;
+  }
+  .quick {
+    width: 182px;
+  }
+  .welcome .postcard {
+    max-width: 60%;
+  }
+  .settings-card {
+    padding: 23px;
+  }
+  .account-tools .fields {
+    flex-basis: 45%;
+    min-width: 305px;
+  }
+  .intro .btn {
+    padding: 0 15px;
+  }
+}
+@media (max-width: 680px) {
+  .account-tools .fields.account-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .account-filters .find {
+    grid-column: span 2;
+  }
+  .account-filters .dropdown {
+    max-width: none;
+  }
+  .topbar {
+    padding: 14px 0 17px;
+  }
+  .topbar h1 {
+    font-size: 21px;
+  }
+  .top-tools {
+    gap: 4px;
+  }
+  .quick {
+    width: 34px;
+  }
+  .quick kbd,
+  .quick span {
+    display: none;
+  }
+  .quick,
+  .theme-button {
+    padding: 0;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+    border-radius: 10px;
+    border: none;
+    background: transparent;
+  }
+  .mobile-pen {
+    margin-left: 4px;
+  }
+  .welcome {
+    align-items: flex-start;
+    min-height: 320px;
+    padding: 25px 24px 135px;
+  }
+  .welcome .postcard {
+    height: 186px;
+    width: auto;
+    max-width: 91%;
+  }
+  .welcome:after,
+  [data-theme='dark'] .welcome:after {
+    background: linear-gradient(180deg, #e9f6f0 0%, #e9f6f0 43%, transparent 70%);
+  }
+  [data-theme='dark'] .welcome:after {
+    background: linear-gradient(180deg, #173f34 0%, #173f34 43%, transparent 70%);
+  }
+  .intro p {
+    max-width: 330px;
+    font-size: 14px;
+    margin: 9px 0 16px;
+  }
+  .intro .btn {
+    min-height: 40px;
+    padding: 0 13px;
+  }
+  .intro h2 {
+    font-size: 22px;
+  }
+  .subheading {
+    margin: 22px 0 13px;
+  }
+  .subheading h2 {
+    font-size: 17px;
+  }
+  .starters {
+    grid-template-columns: 1fr;
+  }
+  .launch-tile {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 16px;
+    border-radius: 13px;
+  }
+  .launch-tile strong {
+    margin-bottom: 2px;
+  }
+  .launch-arrow {
+    position: static;
+    margin-left: auto;
+  }
+  .stamp {
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+  }
+  .privacy {
+    font-size: 12px;
+    align-items: flex-start;
+    margin: 19px 0;
+  }
+  .privacy svg {
+    margin-top: 1px;
+  }
+  .btn {
+    padding: 0 12px;
+    min-height: 40px;
+  }
+  .account-tools .fields {
+    min-width: 0;
+    flex-basis: 100%;
+  }
+  .account-tools {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .account-tools > .row {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .account-tools > .row button {
+    flex: 1;
+    width: 100%;
+  }
+  .account-tools > .find {
+    max-width: none;
+    flex: 1 1 181px;
+  }
+  .dropdown {
+    max-width: 38%;
+  }
+  .dropdown select {
+    min-width: 101px;
+    font-size: 13px;
+  }
+  .find {
+    max-width: none;
+  }
+  .account-row {
+    grid-template-columns: 28px minmax(0, 1fr) 73px;
+    gap: 6px;
+    padding: 12px 10px;
+  }
+  .labels,
+  .batch {
+    height: 46px;
+    min-height: 46px;
+    padding: 5px 10px;
+  }
+  .batch {
+    gap: 7px;
+  }
+  .batch span {
+    font-size: 13px;
+  }
+  .batch .link {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .hide-narrow {
+    display: none;
+  }
+  .only-narrow {
+    display: block;
+  }
+  .text-name strong {
+    font-size: 14px;
+  }
+  .text-name small {
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .star {
+    display: none;
+  }
+  .mail-row {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 14px 10px 14px 15px;
+  }
+  .actions {
+    flex-wrap: nowrap;
+    gap: 2px;
+  }
+  .actions .link {
+    min-width: 32px;
+    padding: 0 6px;
+  }
+  .mail-type {
+    display: none;
+  }
+  .mail-row .ico {
+    min-width: 30px;
+  }
+  .mail-row > .ico + .ico {
+    margin-left: 0;
+  }
+  .mail-row .badge {
+    font-size: 11px;
+    padding: 3px 7px;
+  }
+  .pager {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .empty {
+    padding: 36px 15px;
+  }
+  .settings-card {
+    padding: 19px;
+  }
+  .settings-card h2 {
+    font-size: 17px;
+  }
+  .setting-row {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .choices {
+    width: 100%;
+  }
+  .choices button {
+    flex: auto;
+    gap: 4px;
+    padding: 6px 7px;
+    white-space: nowrap;
+  }
+  .choices button svg:not(.postcard) {
+    height: 14px;
+    width: 14px;
+  }
+  .settings-card p,
+  .settings-card a {
+    font-size: 13px;
+  }
+  .settings {
+    gap: 14px;
+  }
+  .modal-body {
+    padding: 12px 19px 20px;
+  }
+  .modal-head {
+    padding: 16px 15px 0 19px;
+  }
+  .modal-head h2 {
+    font-size: 18px;
+  }
+  .modal-foot {
+    padding: 14px 19px 17px;
+  }
+  dialog {
+    max-height: 92dvh;
+    border-radius: 15px;
+  }
+  .toast-layer {
+    bottom: 15px;
+  }
+  .writing .topbar {
+    padding-bottom: 10px;
+  }
+  .compose-caption {
+    margin-bottom: 8px;
+  }
+  .editor-line {
+    margin: 0 14px;
+    min-height: 47px;
+    gap: 6px;
+  }
+  .editor-line label {
+    min-width: 50px;
+    font-size: 13px;
+  }
+  .editor-line input:not([type='checkbox'], [type='range'], [type='file']) {
+    height: 46px;
+    font-size: 14px;
+  }
+  .editor-line .ico {
+    min-width: 29px;
+  }
+  .toolbar {
+    gap: 3px;
+    padding: 6px 11px;
+  }
+  .divider {
+    display: none;
+  }
+  .toolbar .ico {
+    min-width: 29px;
+    width: 29px;
+    min-height: 30px;
+    height: 30px;
+  }
+  .editor-area .tiptap,
+  .plain-body,
+  .plain-body:focus {
+    font-size: 15px;
+    min-height: 216px;
+    padding: 16px 15px 32px;
+  }
+  .editor-tools {
+    padding: 7px;
+    gap: 3px;
+  }
+  .editor-tools .link {
+    font-size: 13px;
+    padding: 2px 5px;
+    gap: 4px;
+  }
+  .editor-tools .format {
+    font-size: 12px;
+  }
+  .editor-tools small,
+  .editor-footer small {
+    display: none;
+  }
+  .editor-footer {
+    padding: 11px 15px;
+    flex-wrap: nowrap;
+  }
+  .composer > .error {
+    margin: 6px 14px 15px;
+  }
+  .file-tray {
+    margin: 10px 15px;
+  }
+  .waiting {
+    padding: 12px 3px;
+  }
+  .verified {
+    font-size: 13px;
+    padding: 9px;
+    flex-wrap: wrap;
+  }
+  .suggestions {
+    left: 10px;
+    width: calc(100% - 20px);
+  }
+}
+@media (max-width: 448px) {
+  .toolbar {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4px;
+    padding-block: 5px;
+  }
+  .toolbar .ico {
+    width: 100%;
+    height: 33px;
+    min-height: 33px;
+  }
+}
+@media (max-width: 380px) {
+  .frame {
+    width: 93%;
+  }
+  .welcome {
+    padding: 19px 16px 124px;
+  }
+  .intro p {
+    font-size: 13px;
+  }
+  .welcome .postcard {
+    height: 160px;
+  }
+  .row {
+    gap: 6px;
+  }
+  .btn,
+  .intro .btn {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .launch-tile {
+    gap: 10px;
+    padding: 12px 13px;
+  }
+  .topbar {
+    gap: 3px;
+  }
+  .topbar h1 {
+    font-size: 20px;
+  }
+  .top-tools {
+    gap: 2px;
+  }
+  .account-tools .fields {
+    gap: 6px;
+  }
+  .dropdown select {
+    min-width: 92px;
+    padding-left: 9px;
+    padding-right: 25px;
+  }
+  .dropdown svg {
+    right: 7px;
+  }
+  .batch {
+    gap: 3px;
+  }
+  .choices button {
+    font-size: 12px;
+  }
+  .choices button svg:not(.postcard),
+  .editor-tools .format svg {
+    display: none;
+  }
+  .settings-card {
+    padding: 15px;
+  }
+  .editor-tools .link {
+    font-size: 12px;
+    padding: 2px 4px;
+  }
+  .editor-tools .link svg:not(.postcard) {
+    width: 14px;
+    height: 14px;
+  }
+  .config-id .between {
+    gap: 6px;
+  }
+  .config-id .between a {
+    font-size: 12px;
+  }
+  .modal-head h2 {
+    font-size: 17px;
+  }
+  .preview h3 {
+    font-size: 17px;
+  }
+  .editor-footer {
+    padding: 11px 10px;
+  }
+  .summary-numbers strong {
+    font-size: 16px;
+  }
+}

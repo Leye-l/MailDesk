@@ -1,0 +1,443 @@
+/* MailDesk 3.6 — a quiet, information-first mail workbench.
+   Applied from AI for UI: stable data, restrained motion, capable touch controls. */
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+  scroll-padding-top: 20px;
+}
+body {
+  min-width: 300px;
+  min-height: 100dvh;
+}
+button,
+a,
+[role='button'] {
+  touch-action: manipulation;
+}
+button,
+[role='button'] {
+  user-select: none;
+  -webkit-user-select: none;
+}
+button,
+input,
+select,
+textarea {
+  font-variant-numeric: tabular-nums;
+}
+svg:not(.postcard) {
+  flex-shrink: 0;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: 12px;
+  z-index: 100;
+  transform: translateY(-160%);
+  padding: 10px 16px;
+  background: var(--paper);
+  color: var(--accent);
+  border: 2px solid var(--focus);
+  border-radius: 8px;
+}
+.skip-link:focus {
+  transform: none;
+}
+#workspace-content:focus {
+  outline: none;
+}
+.sidebar {
+  padding: 30px 16px 22px;
+  background: color-mix(in srgb, var(--paper) 74%, var(--soft));
+  overscroll-behavior: contain;
+}
+.brand {
+  gap: 11px;
+  padding-inline: 12px;
+}
+.brand img {
+  width: 40px;
+  height: 40px;
+}
+.brand-wordmark {
+  font-size: 24px;
+  line-height: 1.15;
+  letter-spacing: -0.9px;
+}
+.brand-wordmark small {
+  display: block;
+  margin-top: 6px;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  color: var(--muted);
+  font-weight: 500;
+}
+.btn.compose-btn {
+  margin: 30px 4px;
+  border-radius: 9px;
+  min-height: 44px;
+  box-shadow: 0 2px 5px #12382f0d;
+}
+.nav-caption {
+  margin-bottom: 10px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.sidebar nav {
+  gap: 6px;
+}
+.side-tab button,
+.side-foot > button {
+  min-height: 44px;
+  padding-inline: 14px 42px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.side-tab button[aria-current='page']::before {
+  content: '';
+  position: absolute;
+  inset: 12px auto 12px 0;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--accent);
+}
+.side-tab small {
+  min-width: 22px;
+  padding: 1px 5px;
+  text-align: center;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--paper) 78%, transparent);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+}
+.local-state {
+  padding-top: 18px;
+  font-size: 13px;
+}
+.local-state small {
+  font-size: 11px;
+  font-weight: 400;
+}
+.frame {
+  width: calc(100% - 72px);
+  max-width: 1280px;
+  padding-bottom: max(40px, env(safe-area-inset-bottom));
+}
+.topbar {
+  align-items: center;
+  gap: 24px;
+  padding: 30px 0 25px;
+  min-height: 138px;
+}
+.page-heading {
+  min-width: 0;
+  flex: 1;
+}
+.page-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.page-breadcrumb svg {
+  width: 12px;
+  height: 12px;
+}
+.page-heading h1 {
+  font-size: 28px;
+  line-height: 1.25;
+  letter-spacing: -0.75px;
+  font-weight: 700;
+}
+.page-heading > p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.top-tools {
+  gap: 12px;
+  flex-shrink: 0;
+}
+.quick {
+  min-height: 38px;
+  border-radius: 8px;
+  width: auto;
+  min-width: 196px;
+  justify-content: flex-start;
+  border-color: var(--border);
+  box-shadow: 0 1px 2px #102e2203;
+}
+.quick kbd {
+  margin-left: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 10px;
+  padding: 0 5px;
+  background: var(--soft);
+}
+.theme-button {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 8px;
+  height: 38px;
+  width: 38px;
+}
+.panel .pager {
+  font-variant-numeric: tabular-nums;
+}
+.account-list .account-row.labels {
+  height: auto;
+  min-height: 54px;
+  padding-block: 12px;
+}
+.btn {
+  min-height: 40px;
+  border-radius: 8px;
+  font-weight: 550;
+  white-space: normal;
+  line-height: 1.45;
+  padding-block: 8px;
+}
+.btn.primary {
+  box-shadow: 0 1px 2px #0d443b12;
+}
+.ico {
+  border-radius: 7px;
+}
+.privacy {
+  font-size: 12px;
+  color: var(--muted);
+}
+.privacy svg {
+  opacity: 0.8;
+}
+/* Do not fade away data while a newer query is pending. Component controls are
+   disabled explicitly, and the existing rows retain their geometry. */
+[aria-busy='true'] {
+  cursor: progress;
+}
+dialog {
+  width: 520px;
+  border-radius: 16px;
+  max-height: min(880px, calc(100dvh - 40px));
+  max-width: calc(100vw - 32px);
+}
+dialog.wide {
+  width: 700px;
+}
+dialog:has(.email-template-fields.with-preview) {
+  width: min(94vw, 1240px);
+}
+.modal-head,
+.modal-foot {
+  flex: 0 0 auto;
+}
+.modal-head {
+  padding: 19px 20px 16px 24px;
+  border-bottom: 1px solid var(--line);
+  min-height: 68px;
+}
+.modal-head h2 {
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+}
+.modal-head .ico {
+  width: 34px;
+  height: 34px;
+}
+.modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 20px 24px 24px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scroll-padding-block: 16px;
+  overscroll-behavior: contain;
+}
+.modal-body.more-below {
+  box-shadow: inset 0 -15px 14px -15px #163e3355;
+}
+.modal-foot {
+  padding: 14px 24px 18px;
+  gap: 9px;
+  background: var(--paper);
+}
+.credential-facts {
+  font-variant-numeric: tabular-nums;
+}
+dialog.instant[open],
+dialog.instant[open]::backdrop,
+:root[data-input='keyboard'] dialog[open],
+:root[data-input='keyboard'] dialog[open]::backdrop {
+  animation: none;
+  transition: none;
+}
+:root[data-input='keyboard'] button {
+  transition: none;
+}
+:root[data-input='keyboard'] button:active:not(:disabled) {
+  transform: none;
+}
+.drawer[open] {
+  max-width: 88vw;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.toast-layer {
+  bottom: max(20px, calc(12px + env(safe-area-inset-bottom)));
+}
+@media (min-width: 1560px) {
+  .frame {
+    width: calc(100% - 96px);
+  }
+}
+@media (max-width: 1210px) {
+  .frame {
+    width: calc(100% - 48px);
+  }
+  .top-tools {
+    gap: 8px;
+  }
+  .quick {
+    width: auto;
+    min-width: 174px;
+  }
+}
+@media (max-width: 1040px) and (min-width: 871px) {
+  .brand {
+    padding-inline: 5px;
+    gap: 8px;
+  }
+  .brand-wordmark {
+    font-size: 21px;
+  }
+  .brand img {
+    width: 34px;
+    height: 34px;
+  }
+  .brand-wordmark small {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+  }
+}
+@media (max-width: 870px) {
+  .frame {
+    width: calc(100% - 40px);
+  }
+  .topbar {
+    gap: 12px;
+    padding-top: calc(20px + env(safe-area-inset-top));
+    min-height: 122px;
+  }
+  .page-breadcrumb {
+    display: none;
+  }
+  .page-heading h1 {
+    font-size: 25px;
+  }
+  .hamburger {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 680px) {
+  .frame {
+    width: calc(100% - 28px);
+    padding-inline: max(0px, env(safe-area-inset-left)) max(0px, env(safe-area-inset-right));
+  }
+  .topbar {
+    gap: 6px;
+    min-height: 86px;
+    padding: calc(15px + env(safe-area-inset-top)) 0 20px;
+  }
+  .page-heading h1 {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+  }
+  .page-heading > p {
+    display: none;
+  }
+  .top-tools {
+    gap: 3px;
+  }
+  .topbar .ico,
+  .topbar .quick {
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
+    min-width: 40px;
+    border: none;
+    background: transparent;
+  }
+  .topbar .quick {
+    padding: 0;
+    justify-content: center;
+  }
+  .topbar .mobile-pen {
+    background: var(--accent-btn);
+    color: var(--on-btn);
+    margin: 0 0 0 3px;
+  }
+  dialog {
+    border-radius: 14px;
+    max-width: calc(100vw - 20px);
+    max-height: calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+  .modal-head {
+    min-height: 62px;
+    padding: 14px 12px 12px 18px;
+  }
+  .modal-body {
+    padding: 18px;
+  }
+  .modal-foot {
+    padding: 12px 18px calc(14px + env(safe-area-inset-bottom));
+  }
+  .btn {
+    min-height: 42px;
+  }
+  .privacy {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+}
+@media (pointer: coarse) {
+  input:not([type='checkbox'], [type='range'], [type='file']),
+  textarea,
+  select,
+  .tiptap[contenteditable='true'],
+  .editor-line input:not([type='checkbox'], [type='range'], [type='file']) {
+    /* Platform input floor wins over compact component selectors. */
+    font-size: 16px !important;
+  }
+  .ico,
+  .btn,
+  .quick,
+  nav button,
+  .topbar .ico,
+  .topbar .quick {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  input[type='checkbox'] {
+    width: 20px;
+    height: 20px;
+  }
+  label:has(input[type='checkbox']) {
+    min-height: 36px;
+  }
+}
+@media (max-width: 380px) {
+  .page-heading h1 {
+    font-size: 20px;
+  }
+}

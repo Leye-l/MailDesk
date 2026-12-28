@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{产品名称}} · {{验证场景}}验证码</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f7f8; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif; color:#0f172a; -webkit-font-smoothing:antialiased;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f4f7f8; padding:36px 16px;">
+    <tr>
+      <td align="center">
+
+        <!-- 顶部品牌名称 -->
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:560px; margin-bottom:18px;">
+          <tr>
+            <td align="center" style="font-size:20px; font-weight:800; letter-spacing:0.5px; color:#0f172a;">
+              {{产品名称}}
+            </td>
+          </tr>
+        </table>
+
+        <!-- 主卡片 -->
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:560px; background-color:#ffffff; border-radius:16px; border:1px solid #dde6e8; overflow:hidden; box-shadow:0 10px 28px rgba(15,23,42,0.06);">
+
+          <!-- 顶部装饰细条 -->
+          <tr>
+            <td style="height:5px; background-color:#0f766e; background-image:linear-gradient(90deg, #0f766e 0%, #0d9488 50%, #0284c7 100%); font-size:0; line-height:0;">
+              &nbsp;
+            </td>
+          </tr>
+
+          <!-- 主体内容 -->
+          <tr>
+            <td style="padding:36px 34px 30px;">
+
+              <!-- 场景标签 -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:0 auto 18px;">
+                <tr>
+                  <td style="padding:5px 14px; border-radius:999px; background-color:#f0fdfa; border:1px solid #ccfbf1; font-size:12px; font-weight:700; color:#0f766e; letter-spacing:0.6px;">
+                    {{验证场景}}
+                  </td>
+                </tr>
+              </table>
+
+              <!-- 标题与收件人 -->
+              <h1 style="margin:0 0 10px; text-align:center; font-size:22px; font-weight:700; color:#0f172a; line-height:1.4;">
+                您的邮箱验证码
+              </h1>
+              <p style="margin:0 0 24px; text-align:center; font-size:14px; line-height:1.7; color:#475569;">
+                您好，<strong>{{用户名}}</strong>，您正在进行「{{验证场景}}」，请在页面中输入以下验证码完成校验：
+              </p>
+
+              <!-- 验证码高亮区 -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 24px; background-color:#f8fafc; border:1px solid #cbd5e1; border-radius:12px;">
+                <tr>
+                  <td style="padding:24px 16px; text-align:center;">
+                    <div style="font-size:12px; font-weight:600; color:#64748b; letter-spacing:1px; margin-bottom:10px;">
+                      一次性 6 位数字验证码
+                    </div>
+                    <div style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; font-size:36px; font-weight:800; letter-spacing:10px; color:#0f766e; line-height:1.2;">
+                      {{6位验证码}}
+                    </div>
+                    <div style="font-size:12px; color:#64748b; margin-top:12px;">
+                      验证码有效期：<strong>{{有效期}}</strong> · 仅限本次验证使用
+                    </div>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- 访问入口 -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 22px;">
+                <tr>
+                  <td align="center">
+                    <a href="{{访问链接}}" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:11px 28px; font-size:14px; font-weight:600; color:#ffffff; background-color:#0f766e; text-decoration:none; border-radius:9px;">
+                      前往官网完成验证
+                    </a>
+                    <div style="margin-top:8px; font-size:12px; color:#64748b; word-break:break-all;">
+                      访问地址：{{访问链接}}
+                    </div>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- 安全提醒 -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#fffbeb; border-left:3px solid #f59e0b; border-radius:8px;">
+                <tr>
+                  <td style="padding:12px 14px; font-size:13px; line-height:1.7; color:#92400e;">
+                    <strong>安全提示：</strong>请勿将此验证码透露给任何人（包括工作人员）。如果这不是您本人的操作，请直接忽略本邮件，您的账户安全不会受到影响。
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- 底部提示 -->
+          <tr>
+            <td style="background-color:#f8fafc; padding:16px 32px; border-top:1px solid #eef2f6; text-align:center; font-size:12px; line-height:1.7; color:#94a3b8;">
+              此邮件由 {{产品名称}} 系统自动发送，请勿直接回复。
+            </td>
+          </tr>
+
+        </table>
+
+        <!-- 页脚 -->
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:560px; margin-top:18px;">
+          <tr>
+            <td align="center" style="font-size:12px; color:#94a3b8;">
+              &copy; 2026 {{产品名称}}
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

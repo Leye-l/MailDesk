@@ -1,0 +1,136 @@
+.smtp-form fieldset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.smtp-form select,
+.smtp-secret {
+  margin-top: 7px;
+}
+.smtp-form small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.smtp-form .smtp-summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: -6px;
+}
+.smtp-summary svg:not(.postcard) {
+  width: 15px;
+  height: 15px;
+  color: var(--accent);
+}
+.smtp-endpoint {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(84px, 32%);
+  gap: 12px;
+}
+.smtp-secret {
+  position: relative;
+}
+.smtp-form .smtp-secret input[type] {
+  padding-right: 47px;
+}
+.smtp-secret .ico {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  translate: 0 -50%;
+}
+.smtp-help {
+  margin-top: 6px;
+}
+.smtp-help a {
+  display: inline-block;
+  font-size: inherit;
+  line-height: 25px;
+  white-space: nowrap;
+}
+.smtp-remember {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  gap: 9px;
+  cursor: pointer;
+}
+.smtp-remember input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex: none;
+  accent-color: var(--accent-btn);
+}
+.smtp-form [role='status'] {
+  margin-top: 12px;
+  color: var(--accent);
+  font-size: 13px;
+}
+.smtp-auto-detect {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.smtp-auto-detect small {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.smtp-setup-state {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px;
+  margin: 18px 0;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  border-radius: 12px;
+}
+.smtp-setup-state > svg {
+  flex: none;
+  color: var(--accent);
+  width: 20px;
+}
+.smtp-setup-state small {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.smtp-setup-state strong {
+  font-size: 13px;
+}
+.smtp-setup-state[data-status='check_failed'] > svg {
+  color: var(--coral);
+}
+.smtp-setup-guide {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.smtp-setup-guide h4,
+.smtp-setup-guide summary {
+  font-size: 13px;
+  color: var(--ink);
+}
+.smtp-setup-guide ol {
+  padding-left: 22px;
+  margin: 10px 0 14px;
+}
+.smtp-setup-guide li {
+  margin-bottom: 7px;
+  overflow-wrap: anywhere;
+}
+.smtp-setup-guide .link {
+  white-space: normal;
+}
+.smtp-setup-guide .row {
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}

@@ -1,0 +1,27 @@
+{
+  "name": "maildesk-ui",
+  "version": "3.43.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test *.test.mjs",
+    "build": "vite build",
+    "check:ui": "node ../tools/polish_css.mjs --check"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@lucide/vue": "^1.94.0",
+    "@tiptap/core": "^3.35.2",
+    "@tiptap/pm": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "@tiptap/vue-3": "^3.35.2",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "dompurify": "^3.5.1",
+    "vite": "^8.4.4",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

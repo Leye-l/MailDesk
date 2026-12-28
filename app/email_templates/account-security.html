@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{产品名称}} · 账号安全提醒</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f8fafc; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif; color:#1e293b; -webkit-font-smoothing:antialiased;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f8fafc; padding:32px 16px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:560px; background-color:#ffffff; border-radius:14px; border:1px solid #e2e8f0;">
+          <tr>
+            <td style="height:5px; background-color:#0f766e; font-size:0; line-height:0;">&nbsp;</td>
+          </tr>
+          <tr>
+            <td style="padding:32px 32px 26px;">
+              <div style="font-size:14px; font-weight:700; color:#0f766e; margin-bottom:12px;">
+                {{产品名称}} · 安全中心
+              </div>
+              <h1 style="margin:0 0 14px; font-size:20px; font-weight:700; color:#0f172a; line-height:1.45;">
+                账号安全核验提醒
+              </h1>
+              <p style="margin:0 0 14px; font-size:14px; line-height:1.85; color:#334155;">
+                您好，{{用户名}}：系统检测到与您账号相关的安全操作：<strong>{{安全事件}}</strong>。
+              </p>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin:18px 0; background-color:#f0fdfa; border:1px solid #99f6e4; border-radius:10px;">
+                <tr>
+                  <td align="center" style="padding:20px 18px;">
+                    <div style="font-size:12px; color:#0f766e; margin-bottom:8px;">本次安全核验码</div>
+                    <div style="font-size:30px; font-weight:700; letter-spacing:6px; color:#0f172a; font-family:Consolas,'Courier New',monospace;">
+                      {{6位验证码}}
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:0 0 12px; font-size:14px; line-height:1.85; color:#334155;">
+                {{处理说明}}
+              </p>
+              <p style="margin:16px 0 8px; text-align:center;">
+                <a href="{{访问链接}}" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:10px 24px; font-size:14px; font-weight:600; color:#ffffff; background-color:#0f766e; text-decoration:none; border-radius:8px;">
+                  前往安全中心核验
+                </a>
+              </p>
+              <p style="margin:0 0 14px; text-align:center; font-size:12px; color:#64748b; word-break:break-all;">
+                访问地址：{{访问链接}}
+              </p>
+              <p style="margin:0; font-size:13px; line-height:1.75; color:#64748b;">
+                如果并非本人操作，请勿向任何人提供上述验证码，并及时修改密码保护账号安全。
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 32px; background-color:#f8fafc; border-top:1px solid #e2e8f0; font-size:12px; line-height:1.75; color:#94a3b8;">
+              本邮件由 {{产品名称}} 安全中心自动发送，请勿泄露验证码。
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
