@@ -132,7 +132,8 @@ MailDesk/
     <td>
       <strong><a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">万事屋AI · AI API Gateway</a></strong><br />
       为本项目提供 <strong>AI Token 与 API 额度赞助</strong>。多模型统一 AI API 网关，兼容 OpenAI、Anthropic 与 Gemini 协议，支持高速流式输出、模型广场比价与开发者文档一站式接入。<br />
-      访问地址：<a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">https://api.wanshwu.cn/</a>
+      访问地址：<a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">https://api.wanshwu.cn/</a><br />
+      赞助商交流群：<a href="https://t.me/wanshwu_ai" target="_blank" rel="noopener noreferrer">https://t.me/wanshwu_ai</a>
     </td>
   </tr>
 </table>

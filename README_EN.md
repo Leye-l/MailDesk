@@ -132,7 +132,8 @@ Special thanks to our sponsor for providing **AI model tokens and API quota** su
     <td>
       <strong><a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">Wanshwu AI · AI API Gateway</a></strong><br />
       Sponsoring <strong>AI model tokens &amp; API credits</strong> for this project. A unified multi-model AI API gateway compatible with OpenAI, Anthropic, and Gemini protocols, featuring high-speed streaming, model pricing comparison, and one-stop developer integration.<br />
-      Website: <a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">https://api.wanshwu.cn/</a>
+      Website: <a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">https://api.wanshwu.cn/</a><br />
+      Community Group: <a href="https://t.me/wanshwu_ai" target="_blank" rel="noopener noreferrer">https://t.me/wanshwu_ai</a>
     </td>
   </tr>
 </table>
