@@ -1,5 +1,7 @@
 # MailDesk
 
+**简体中文** | [English](./README_EN.md)
+
 本地部署的多账号邮件收发、模板管理、队列群发与本地 REST API 工作台，基于 **Go + Vue 3 + SQLite** 构建，单文件可执行程序，开箱即用。
 
 ---
