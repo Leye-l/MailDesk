@@ -113,3 +113,9 @@ MailDesk/
 ## 开源协议
 
 本项目基于 [MIT License](./LICENSE) 开源；第三方依赖许可说明见 [THIRD_PARTY.txt](./THIRD_PARTY.txt) 与 [LICENSE-MSAL.txt](./LICENSE-MSAL.txt)。
+
+---
+
+## 赞助商
+
+- [https://api.wanshwu.cn/](https://api.wanshwu.cn/)
