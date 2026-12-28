@@ -118,4 +118,19 @@ MailDesk/
 
 ## 赞助商
 
-- [https://api.wanshwu.cn/](https://api.wanshwu.cn/)
+感谢以下赞助商为本项目的开发、测试与日常维护提供 **AI 模型 Token 与 API 额度赞助支持**：
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">
+        <img src="./docs/sponsor-wanshwu.jpg" width="68" height="68" alt="万事屋AI" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">万事屋AI · AI API Gateway</a></strong><br />
+      为本项目提供 <strong>AI Token 与 API 额度赞助</strong>。多模型统一 AI API 网关，兼容 OpenAI、Anthropic 与 Gemini 协议，支持高速流式输出、模型广场比价与开发者文档一站式接入。<br />
+      访问地址：<a href="https://api.wanshwu.cn/" target="_blank" rel="noopener noreferrer">https://api.wanshwu.cn/</a>
+    </td>
+  </tr>
+</table>
